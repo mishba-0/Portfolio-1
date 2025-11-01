@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Misbha Tahir Iqbal — Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo">MA</div>
+        <div>
+          <h1>Misbha_Tahir_Iqbal</h1>
+          <div class="subtitle">Product Designer • Developer • Maker</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-left card">
+          <h2 id="typewriter" class="hero-title"></h2>
+          <p class="lead">I build beautiful web products and interfaces. I love React, clean design, and turning ideas into usable apps.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="https://www.linkedin.com/in/misbha-tahir-iqbal-a8b287385/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn ghost" href="https://github.com/mishba-0" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <aside class="hero-right card profile">
+          <div class="avatar">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=60&fit=crop&auto=format" alt="Muhammad Ahsaan">
+          </div>
+          <h3>Misbha Tahir Iqbal</h3>
+          <div class="muted">Frontend Developer • Open-source Enthusiast</div>
+          <div class="links">
+            <a class="chip" href="Misbha recently posted on LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="chip" href="https://github.com/mishba-0?tab=repositories" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" class="projects">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <div class="muted">5 projects — click to view demo or repo</div>
+        </div>
+        <div class="grid">
+          <!-- Project 1 -->
+          <article class="project card reveal" data-demo="#" data-github="#">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=60&fit=crop&auto=format" alt="Project One">
+            <div class="content">
+              <h3>Project One</h3>
+              <p class="muted">A modern web app that helps users manage tasks and collaborate in realtime.</p>
+              <div class="actions">
+                <button class="btn small demo">View Demo</button>
+                <button class="btn small ghost repo">GitHub</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project card reveal" data-demo="#" data-github="#">
+            <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=1200&q=60&fit=crop&auto=format" alt="Project Two">
+            <div class="content">
+              <h3>Project Two</h3>
+              <p class="muted">Open-source component library and design system used across multiple apps.</p>
+              <div class="actions">
+                <button class="btn small demo">View Demo</button>
+                <button class="btn small ghost repo">GitHub</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project card reveal" data-demo="#" data-github="#">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&q=60&fit=crop&auto=format" alt="Project Three">
+            <div class="content">
+              <h3>Project Three</h3>
+              <p class="muted">A developer tooling app for automated builds and previews.</p>
+              <div class="actions">
+                <button class="btn small demo">View Demo</button>
+                <button class="btn small ghost repo">GitHub</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project card reveal" data-demo="#" data-github="#">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=60&fit=crop&auto=format" alt="Project Four">
+            <div class="content">
+              <h3>Project Four</h3>
+              <p class="muted">A small SaaS product for customer feedback and analytics.</p>
+              <div class="actions">
+                <button class="btn small demo">View Demo</button>
+                <button class="btn small ghost repo">GitHub</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project card reveal" data-demo="#" data-github="#">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=60&fit=crop&auto=format" alt="Project Five">
+            <div class="content">
+              <h3>Project Five</h3>
+              <p class="muted">A micro-product that automates daily workflow tasks using smart rules.</p>
+              <div class="actions">
+                <button class="btn small demo">View Demo</button>
+                <button class="btn small ghost repo">GitHub</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="card">
+          <h3>About Me</h3>
+          <p class="muted">I’m a frontend developer focused on crafting accessible, performant interfaces. I enjoy working on product design, open-source, and building tools that make developer lives easier.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact card">
+        <h3>Contact</h3>
+        <p class="muted">Email: <a href="mailto:you@example.com">misbhatahiriqbal@gmail.com</a></p>
+        <form id="contactForm" class="contact-form">
+          <input name="name" placeholder="Your name" required />
+          <input name="email" type="email" placeholder="Your email" required />
+          <textarea name="message" placeholder="Message" rows="4" required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">Built with ❤️ by Muhammad Ahsaan — Replace links & images with your own.</footer>
+  </div>
+
+  <script src="./App.js"></script>
+</body>
+</html>
